@@ -1,0 +1,1 @@
+This page converts a Markdown file to HTML using the marked.js library. It also uses highlight.js to highlight code blocks. The conversion happens client-side when the page loads. The markdown content is loaded from a base64-encoded data URL. The resulting HTML is rendered inside the #markdown-output div.
